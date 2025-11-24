@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="rsc/css/bootstrap.min.css">
+    <link rel="stylesheet" href="rsc/css/style.css">
+    <title>ModernFolkDance</title>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+    <h2>MODERN FOLK DANCE</h2>
+    <div class="user-info">
+        <img src="img/Profile.jpg" alt="Profile" class="profile-pic">
+        <span>Jiji</span>
+    </div>
+</header>
+
+<!-- CAROUSEL -->
+<div class="container-fluid px-0 mt-4">
+    <div id="carouselCaps" class="carousel slide w-100" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="img/5.webp" class="d-block w-100" alt="...">
+                <div class="carousel-caption">
+                    <h1>Tradition Meets Modern Movement</h1>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="img/6.JPG" class="d-block w-100" alt="...">
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="img/7.jpg" class="d-block w-100" alt="...">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaps" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselCaps" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</div>
+
+<!-- IMAGE GRID -->
+<section class="image-grid container mt-5">
+
+    <div class="grid-card">
+        <img src="img/1.png" alt="Dancers in colorful costumes">
+        <p>Traditional dancers in colorful costumes, showcasing precise footwork and lively rhythms.</p>
+    </div>
+
+    <div class="grid-card">
+        <img src="img/2.png" alt="Fusion choreography">
+        <p>Contemporary choreography blending folk steps with modern movement and creativity.</p>
+    </div>
+
+    <div class="grid-card">
+        <img src="img/3.png" alt="Group performance">
+        <p>Ensemble performance highlighting cultural pride, synchronized formations, and stage presence.</p>
+    </div>
+
+</section>
+
+<!-- SUBSCRIPTION-->
+
+<section class="subscribe-section text-center py-5">
+    <h2>Enjoy Cultural Dance?</h2>
+    <p>Receive monthly updates, event announcements, workshops, and featured performances inspired by the images above.</p>
+    <form class="subscribe-form d-flex justify-content-center mt-3" action="#" method="post" onsubmit="return false;">
+        <input type="email" class="form-control form-control-lg me-2" placeholder="Enter your email" aria-label="Email address" required>
+        <button type="submit" class="btn btn-primary btn-lg">Subscribe</button>
+    </form>
+    <small class="d-block mt-2 text-muted">We respect your privacy — unsubscribe anytime.</small>
+</section>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+    Developed by CS2B
+</footer>
+
+<script src="rsc/js/bootstrap.min.js"></script>
+</body>
+</html>
